@@ -78,6 +78,17 @@ The focus of this project is on clean backend design, proper data handling, and 
    npm run dev
 
 ---
+## Frontend
+
+A simple React-based UI is included to interact with backend APIs:
+- Create users
+- Add financial records
+- View dashboard summary
+
+Run frontend:
+cd frontend
+npm install
+npm run dev
 
 ## Assumptions
 
